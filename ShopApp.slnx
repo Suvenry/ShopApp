@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ShopApp.Data/ShopApp.Data.csproj" Id="36953d1b-8866-42b5-9671-3a917408bf6c" />
+  <Project Path="ShopApp.UI/ShopApp.UI.csproj" Id="3f2eb28b-b7ca-4120-8cc6-1d6403c0eab8" />
+</Solution>
